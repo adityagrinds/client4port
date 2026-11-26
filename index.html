@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Mayank Sheoran — Mechanical Engineering · Builder</title>
+  <meta name="description" content="Mayank Sheoran — B.Tech Mechanical Engineering, Manav Rachna University. Sensors, embedded builds, apps and machines." />
+  <meta name="theme-color" content="#06080d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23c8ff3e'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,Arial' font-weight='900' font-size='24' fill='%2306080d'%3EMS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,100..900&family=DM+Sans:opsz,wght@9..40,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="pre-panel pre-top"></div>
+    <div class="pre-panel pre-bot"></div>
+    <div class="pre-inner">
+      <div class="pre-meta mono"><span>MS · TF-26</span><span>Engine start sequence</span></div>
+      <div class="pre-count"><span id="preCount">000</span><i>N1</i></div>
+      <div class="pre-bar"><span id="preBar"></span></div>
+      <div class="pre-meta mono"><span id="preStatus">Bleed air open</span><span>MRU · Mech</span></div>
+    </div>
+  </div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <div class="cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"><span class="cursor-label">OPEN</span></div></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo magnetic" data-link>
+      <span class="logo-mark">MS</span>
+      <span class="logo-text mono">Mayank Sheoran<br/><em>B.Tech · Mechanical</em></span>
+    </a>
+    <nav class="nav-links mono">
+      <a href="#about" data-link><i>A</i>Profile</a>
+      <a href="#projects" data-link><i>B</i>Build log</a>
+      <a href="#lab" data-link><i>C</i>Test bench</a>
+      <a href="#journey" data-link><i>D</i>Specs</a>
+      <a href="#contact" data-link><i>E</i>Signal</a>
+    </nav>
+    <div class="nav-status mono"><span class="pulse"></span>Open to projects &amp; internships</div>
+    <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="#about" data-link><i class="mono">A</i>Profile</a>
+      <a href="#projects" data-link><i class="mono">B</i>Build log</a>
+      <a href="#lab" data-link><i class="mono">C</i>Test bench</a>
+      <a href="#journey" data-link><i class="mono">D</i>Specs</a>
+      <a href="#contact" data-link><i class="mono">E</i>Signal</a>
+    </nav>
+    <p class="mono">MRU · B.Tech ME · 2K26MEU01SN018</p>
+  </div>
+
+  <main id="smooth">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-name">
+        <p class="mono hero-kicker"><span class="dot"></span>Portfolio / Vol. 01 — Mechanical Engineering</p>
+        <h1 aria-label="Mayank Sheoran">
+          <span class="nm-first" aria-hidden="true">Mayank</span>
+          <span class="nm-last" aria-hidden="true">SHEORAN</span>
+        </h1>
+        <p class="hero-role">Designs on paper. <em>Proves it on the bench.</em><br/>First-year engineer building machines that sense, think and react.</p>
+      </div>
+
+      <div class="hero-photo" id="heroPhotoWrap">
+        <svg class="lens-ring" viewBox="0 0 400 400" aria-hidden="true">
+          <circle cx="200" cy="200" r="196" fill="none" stroke="currentColor" stroke-width="1" opacity=".5"/>
+          <circle cx="200" cy="200" r="172" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6" opacity=".7"/>
+          <g id="lensTicks"></g>
+        </svg>
+        <div class="photo-glow"></div>
+        <img src="assets/img/mayank-cutout.png" alt="Mayank Sheoran" id="heroPhoto" class="ph-color" />
+        <div class="iris" id="iris" aria-hidden="true"></div>
+        <div class="ph-hud mono" aria-hidden="true">
+          <span>ƒ/<b id="fstop">22</b></span><span>ISO 100</span><span>1/250</span><span class="rec">● REC</span>
+        </div>
+      </div>
+
+      <dl class="hero-specs mono">
+        <div><dt>Institution</dt><dd>Manav Rachna University</dd></div>
+        <div><dt>Discipline</dt><dd>B.Tech — Mechanical</dd></div>
+        <div><dt>Enrolment</dt><dd>2K26MEU01SN018</dd></div>
+        <div><dt>Status</dt><dd>Sem I · Building</dd></div>
+      </dl>
+
+      <div class="hero-scroll mono">
+        <span>Scroll — spool up</span>
+        <div class="scroll-line"><i></i></div>
+      </div>
+      <div class="hero-coords mono" aria-hidden="true">
+        <span>28.45°N · 77.29°E</span><span id="heroClock">--:--:--</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Suck</span><b>✦</b><span>squeeze</span><b>✦</b><span>Bang</span><b>✦</b><span>blow</span><b>✦</b><span>Thrust</span><b>✦</b><span>repeat</span><b>✦</b>
+        <span>Suck</span><b>✦</b><span>squeeze</span><b>✦</b><span>Bang</span><b>✦</b><span>blow</span><b>✦</b><span>Thrust</span><b>✦</b><span>repeat</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="section-head">
+        <p class="mono label">[ A — Profile ]</p>
+        <p class="mono label right">Turbofan · cutaway · fig. 01</p>
+      </div>
+      <p class="about-big" id="aboutText">
+        Mayank here. I learn machines by building small ones — <span class="serif">circuits that listen,</span> lights that answer back, apps that do the math. First semester, six working builds, and a simple rule: if it isn't tested on the bench, <span class="serif">it isn't done.</span>
+      </p>
+
+      <div class="stats">
+        <div class="stat"><b data-count="6">0</b><span class="mono">Working builds · Sem I</span></div>
+        <div class="stat"><b data-count="4">0</b><span class="mono">Sensor &amp; I/O types used</span></div>
+        <div class="stat"><b data-count="1">0</b><span class="mono">Android app shipped</span></div>
+        <div class="stat"><b>24/7</b><span class="mono">Tinkering mode</span></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects" id="projects">
+      <div class="projects-intro">
+        <p class="mono label">[ B — Build log ]</p>
+        <h2 class="mega split-chars">Build <span class="serif">log</span></h2>
+        <p class="projects-sub">Every entry here was wired, flashed and tested by hand. Open one to see the footage, the logic and the parts list.</p>
+        <p class="mono hint">Keep scrolling →</p>
+      </div>
+      <div class="projects-pin">
+        <div class="projects-track" id="projectsTrack"></div>
+      </div>
+    </section>
+
+    <!-- ============ LAB ============ -->
+    <section class="lab section" id="lab">
+      <div class="section-head">
+        <p class="mono label">[ C — Test bench ]</p>
+        <p class="mono label right">Interactive · live logic</p>
+      </div>
+      <h2 class="mega split-chars">Test <span class="serif">bench</span></h2>
+      <p class="lab-sub">Same logic as the real hardware, running right here in your browser. Move the object, turn the knobs, punch in numbers — watch the system respond.</p>
+
+      <div class="pipeline">
+        <svg class="pipe-svg" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path id="pipePath" d="M0 60 H1000" /></svg>
+        <div class="pipe-node"><i class="mono">Input</i><b>Detect</b><span>Echo timing, knob voltage, a digital trigger</span></div>
+        <div class="pipe-node"><i class="mono">Logic</i><b>Decide</b><span>The UNO reads, scales and compares — thousands of times a second</span></div>
+        <div class="pipe-node"><i class="mono">Output</i><b>Respond</b><span>Light, brightness, serial data, a number on a screen</span></div>
+      </div>
+
+      <div class="lab-grid">
+        <article class="sim sim-wide" id="simProx">
+          <header class="sim-head"><span class="mono">TB-01</span><h3>Proximity Sentinel</h3><span class="mono sim-tag">HC-SR04 + POT</span></header>
+          <div class="prox-stage" id="proxStage">
+            <div class="prox-sensor"><i></i><i></i></div>
+            <div class="prox-waves" id="proxWaves"></div>
+            <div class="prox-threshold" id="proxThreshold"><span class="mono">TRIGGER LINE</span></div>
+            <div class="prox-object" id="proxObject" tabindex="0" role="slider" aria-label="Object distance" aria-valuemin="2" aria-valuemax="40"><span class="mono">DRAG</span></div>
+            <div class="prox-ruler mono" id="proxRuler"></div>
+          </div>
+          <div class="sim-controls">
+            <div class="readout">
+              <div><span class="mono">Distance</span><b id="proxDist">20.0</b><em>cm</em></div>
+              <div><span class="mono">Threshold</span><b id="proxThr">16</b><em>cm</em></div>
+              <div class="led-wrap"><span class="mono">Alert LED</span><div class="led" id="proxLed"></div></div>
+            </div>
+            <label class="knob-row"><span class="mono">Pot → trigger distance</span><input type="range" id="proxPot" min="4" max="30" value="16" /></label>
+            <div class="serial mono" id="proxSerial" data-lenis-prevent></div>
+          </div>
+        </article>
+
+        <article class="sim" id="simDim">
+          <header class="sim-head"><span class="mono">TB-02</span><h3>Knob-to-Light</h3><span class="mono sim-tag">ADC → PWM</span></header>
+          <div class="dim-stage">
+            <div class="knob" id="dimKnob" tabindex="0" role="slider" aria-label="Potentiometer" aria-valuemin="0" aria-valuemax="1023"><i></i></div>
+            <div class="bulb"><div class="led big" id="dimLed"></div></div>
+          </div>
+          <canvas class="pwm" id="dimPwm" width="600" height="120"></canvas>
+          <div class="readout small">
+            <div><span class="mono">analogRead</span><b id="dimRaw">512</b></div>
+            <div><span class="mono">analogWrite</span><b id="dimPwmVal">127</b></div>
+            <div><span class="mono">Duty</span><b id="dimDuty">50</b><em>%</em></div>
+          </div>
+        </article>
+
+        <article class="sim" id="simBar">
+          <header class="sim-head"><span class="mono">TB-03</span><h3>Four-Stage Meter</h3><span class="mono sim-tag">LEVEL BAR</span></header>
+          <div class="dim-stage">
+            <div class="knob" id="barKnob" tabindex="0" role="slider" aria-label="Potentiometer" aria-valuemin="0" aria-valuemax="1023"><i></i></div>
+            <div class="bar-leds" id="barLeds"><div class="led r"></div><div class="led r"></div><div class="led y"></div><div class="led y"></div></div>
+          </div>
+          <div class="bar-scale mono"><span>0</span><span>256</span><span>512</span><span>768</span><span>1023</span></div>
+          <div class="readout small">
+            <div><span class="mono">analogRead</span><b id="barRaw">0</b></div>
+            <div><span class="mono">Stages lit</span><b id="barCount">0</b><em>/4</em></div>
+          </div>
+        </article>
+
+        <article class="sim sim-calc" id="simCalc">
+          <header class="sim-head"><span class="mono">TB-04</span><h3>Pocket Calculator</h3><span class="mono sim-tag">MIT APP INVENTOR</span></header>
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-status mono"><span>12:30</span><span>▾◢ ▮</span></div>
+            <div class="phone-bar">Calculator App <span>⋮</span></div>
+            <div class="phone-body">
+              <input type="number" id="calcA" placeholder="First number" inputmode="decimal" />
+              <input type="number" id="calcB" placeholder="Second number" inputmode="decimal" />
+              <div class="calc-result" id="calcResult">Result</div>
+              <div class="calc-ops"><button data-op="+">+</button><button data-op="-">−</button><button data-op="*">×</button><button data-op="/">÷</button></div>
+            </div>
+          </div>
+          <p class="calc-note">Built visually in App Inventor: two inputs, four operation buttons and a result label, joined with event blocks. Go ahead, run it.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="journey section" id="journey">
+      <div class="section-head">
+        <p class="mono label">[ D — Specs ]</p>
+        <p class="mono label right">Data plate</p>
+      </div>
+
+      <div class="journey-grid">
+        <div class="edu-card tilt">
+          <div class="edu-top mono"><span>DATA PLATE · ACADEMIC</span><span>Since 2026</span></div>
+          <h3>Manav Rachna<br/><span class="serif">University</span></h3>
+          <p class="edu-prog">B.Tech in<br/><b>Mechanical Engineering</b></p>
+          <div class="edu-id mono">
+            <div><span>Enrolment no.</span><b>2K26MEU01SN018</b></div>
+            <div><span>Stage</span><b>Semester I</b></div>
+            <div><span>Based in</span><b>Faridabad, HR</b></div>
+          </div>
+          <svg class="edu-gear" viewBox="0 0 100 100" aria-hidden="true"><use href="#fanIcon"/></svg>
+        </div>
+
+        <div class="skills">
+          <p class="mono label">Capabilities</p>
+          <ul class="skill-list">
+            <li><span>Arduino UNO</span><i class="mono">Control</i></li>
+            <li><span>C / C++ sketches</span><i class="mono">Firmware</i></li>
+            <li><span>Ultrasonic ranging</span><i class="mono">Sensing</i></li>
+            <li><span>ADC, PWM &amp; digital I/O</span><i class="mono">Signals</i></li>
+            <li><span>Circuit prototyping</span><i class="mono">Breadboard</i></li>
+            <li><span>Serial monitoring</span><i class="mono">Debug</i></li>
+            <li><span>MIT App Inventor</span><i class="mono">Android</i></li>
+            <li><span>Engineering mechanics</span><i class="mono">Learning now</i></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-line"><span></span></div>
+        <div class="tl-item"><i class="mono">T+0</i><b>Ignition</b><p>Joined B.Tech Mechanical at Manav Rachna University, 2026.</p></div>
+        <div class="tl-item"><i class="mono">T+1</i><b>Analog world</b><p>Knobs, voltages and PWM — making LEDs fade and bars climb.</p></div>
+        <div class="tl-item"><i class="mono">T+2</i><b>Seeing with sound</b><p>HC-SR04 rangefinding and an alarm with an adjustable trigger.</p></div>
+        <div class="tl-item"><i class="mono">T+3</i><b>Shipped an app</b><p>A four-function calculator for Android in App Inventor.</p></div>
+        <div class="tl-item future"><i class="mono">T+∞</i><b>Full thrust</b><p>Motors, mechanisms, CAD and bigger machines next.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <p class="mono label">[ E — Signal ]</p>
+      <h2 class="contact-big">
+        <span class="line"><span>Got an idea?</span></span>
+        <span class="line"><span>Let's make it</span></span>
+        <span class="line"><span><span class="serif">spin.</span></span></span>
+      </h2>
+      <div class="contact-row" id="contactLinks"></div>
+      <a href="#contact" class="cta magnetic" id="contactCta"><span>Start a build</span><i>↗</i></a>
+    </section>
+
+    <footer class="footer mono">
+      <span>© <span id="year">2026</span> Mayank Sheoran</span>
+      <span>Built like a machine — tested like one too</span>
+      <a href="#hero" data-link>Return to intake ↑</a>
+    </footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-bg"></div>
+    <div class="modal-panel" data-lenis-prevent>
+      <button class="modal-close mono" id="modalClose" aria-label="Close">Close ✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="fanIcon" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <circle cx="50" cy="50" r="9" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M50 41 C 56 28, 70 18, 80 14"/><path d="M59 50 C 72 56, 82 70, 86 80"/><path d="M50 59 C 44 72, 30 82, 20 86"/><path d="M41 50 C 28 44, 18 30, 14 20"/>
+        <path d="M56 43 C 68 36, 82 34, 92 36"/><path d="M57 56 C 64 68, 66 82, 64 92"/><path d="M44 57 C 32 64, 18 66, 8 64"/><path d="M43 44 C 36 32, 34 18, 36 8"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <script src="libs/three.min.js"></script>
+  <script src="libs/gsap.min.js"></script>
+  <script src="libs/ScrollTrigger.min.js"></script>
+  <script src="libs/SplitText.min.js"></script>
+  <script src="libs/ScrambleTextPlugin.min.js"></script>
+  <script src="libs/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/lab.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
